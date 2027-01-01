@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">Laika ēdiens</string>
+    <string name="header_subtitle">Apmeklējuma, pasūtījumu un rindas prototips • SQLite</string>
+
+    <string name="role_switcher_label">Lietotāja loma (skats pēc dokumentācijas)</string>
+    <string name="role_user">Parasts lietotājs</string>
+    <string name="role_worker">Ēdnīcas darbinieks</string>
+    <string name="role_admin">Sistēmas admins</string>
+
+    <string name="user_step_time">1. Laiks</string>
+    <string name="user_step_menu">2. Ēdienkarte</string>
+    <string name="user_step_orders">3. Pasūtījumi</string>
+
+    <string name="user_section1_title">1. Ēdnīca un apmeklējuma laiks</string>
+    <string name="prep_window_preview">Gatavošanas sākums: %1$s\nApmeklējuma laiks: %2$s\nPabeigšanas periods līdz: %3$s</string>
+    <string name="ednica_details_fmt">Adrese: %1$s\nDarba laiks: %2$s\nNoslogojums: %3$s</string>
+    <string name="check_time_btn">Pārbaudīt laiku un atvērt ēdienkarti</string>
+    <string name="time_not_checked">Nav veikta apmeklējuma laika pārbaude.</string>
+    <string name="no_canteens_available">Datubāzē nav reģistrētu ēdnīcu.</string>
+
+    <string name="user_section2_title">2. Ēdienkarte un grozs</string>
+    <string name="menu_item_fmt">%1$s — %2$s €</string>
+    <string name="add_item_btn">+ Pievienot</string>
+    <string name="cart_empty">Grozs ir tukšs | Kopsumma: 0.00 €</string>
+    <string name="cart_summary_fmt">%1$s\n\nKopsumma: %2$s €</string>
+    <string name="clear_cart_btn">Notīrīt grozu</string>
+    <string name="submit_order_btn">Pabeigt pasūtījumu</string>
+
+    <string name="toast_verify_time_first">Vispirms pārbaudiet derīgu apmeklējuma laiku!</string>
+    <string name="toast_empty_cart">Grozs ir tukšs — pievienojiet vismaz vienu ēdienu!</string>
+    <string name="toast_order_created">Pasūtījums #%1$d saglabāts DB (GAIDA_APMAKSU).\nPeriods: %2$s – %3$s</string>
+
+    <string name="user_section3_title">3. Maksājums, periods un statuss</string>
+    <string name="active_order_full_fmt">Pasūtījums #%1$d | %2$s | %3$s €\nPeriods: gatavošana %4$s, apmeklējums %5$s, līdz %6$s</string>
+    <string name="no_active_order">Nav izvēlēta aktīva pasūtījuma.</string>
+
+    <string name="pay_ok_btn">Apmaksāt</string>
+    <string name="pay_fail_btn">Atcelt</string>
+    <string name="status_prep_btn">Sākt gatavot</string>
+    <string name="status_ready_btn">Pabeigts</string>
+    <string name="status_arrived_btn">Esmu ieradies</string>
+
+    <string name="notify_prep_started">Paziņojums: Pasūtījums #%1$d sācis gatavoties (%2$s – %3$s).</string>
+    <string name="notify_order_completed">Paziņojums: Pasūtījums #%1$d pabeigts periodā %2$s – %3$s.</string>
+    <string name="notify_client_arrived">Ēdnīcas personāls informēts par klienta ierašanos (#%1$d)</string>
+
+    <string name="worker_title">Ēdnīcas darbinieka skats</string>
+    <string name="worker_subtitle">Apmaksāto pasūtījumu rinda, statusu maiņa un klienta ierašanās</string>
+
+    <string name="admin_title">Sistēmas administratora skats</string>
+    <string name="admin_subtitle">Ēdnīcu reģistra, darba laiku un datu uzturēšana (SQLite)</string>
+    <string name="admin_edit_section">Labot vai dzēst esošu ēdnīcu</string>
+    <string name="admin_add_section">Reģistrēt jaunu ēdnīcu</string>
+    <string name="hint_canteen_name">Ēdnīcas nosaukums</string>
+    <string name="hint_canteen_address">Ēdnīcas adrese</string>
+    <string name="hint_canteen_hours">Darba laiks (piem., 08:00–17:00)</string>
+    <string name="admin_save_btn">Saglabāt labojumus</string>
+    <string name="admin_delete_btn">Dzēst ēdnīcu</string>
+    <string name="admin_add_btn">Pievienot ēdnīcu</string>
+
+    <string name="db_no_orders">SQLite tabulā \x27Pasutijumi\x27 pašlaik nav ierakstu.</string>
+    <string name="arrived_yes">JĀ (personāls informēts)</string>
+    <string name="arrived_no">NĒ</string>
+    <string name="order_card_fmt">#%1$d | %2$s | Laiks: %3$s\nPeriods: %4$s – %5$s\nStatuss: %6$s | Ieradies: %7$s | Kopā: %8$s €\nPreces: %9$s</string>
+
+    <string name="menu_gallery_btn">Galerijas skats</string>
+    <string name="menu_list_btn">Saraksta skats</string>
+    <string name="price_euro_fmt">%1$s €</string>
+    <string name="photo_template_short">Attēla\nsagatave</string>
+    <string name="photo_template_label">Attēla sagatave\n(%1$s)</string>
+
+    <string name="badge_idle">NAV AKTĪVA</string>
+    <string name="no_active_order_period">Izveidojiet jaunu pasūtījumu 2. sadaļā.</string>
+    <string name="order_number_title">Pasūtījums #%1$d</string>
+    <string name="order_canteen_total_fmt">%1$s • Kopā: %2$s €</string>
+
+    <string name="pill_prep_start">Gatavo sākums</string>
+    <string name="pill_visit">Apmeklējums</string>
+    <string name="pill_complete_by">Pabeigšana līdz</string>
+
+    <string name="stage_hint_pending_pay">Gaida maksājuma apstiprināšanu, lai nonāktu ēdnīcas rindā.</string>
+    <string name="stage_hint_paid_queued">Rindā • Gatavošanas sākums ap %1$s, pabeigšana līdz %2$s.</string>
+    <string name="stage_hint_preparing">Ēdiens gatavojas • Plānotais laika periods: %1$s – %2$s.</string>
+    <string name="stage_hint_ready_period">Plānotais laika periods: %1$s – %2$s.</string>
+    <string name="order_items_label">Preces: %1$s</string>
+    <string name="stage_hint_ready_confirm_arrival">Pasūtījums ir GATAVS! Spiediet \x27Esmu ieradies\x27, lai apstiprinātu ierašanos un pabeigtu skatu.</string>
+
+    <string name="toast_must_pay_before_prep">Pasūtījums #%1$d nav apmaksāts (%2$s). Gatavošanu var sākt tikai pēc apmaksas!</string>
+    <string name="paid_yes">APMAKSĀTS</string>
+    <string name="paid_no">NAV APMAKSĀTS</string>
+    <string name="badge_paid">APMAKSĀTS</string>
+    <string name="badge_unpaid">NAV APMAKSĀTS</string>
+    <string name="worker_selected_fmt">Izvēlēts #%1$d • %2$s • %3$s\nPeriods: %4$s – %5$s</string>
+    <string name="worker_card_meta_fmt">%1$s • %2$s € • Ieradies: %3$s</string>
+
+    <string name="canteen_card_title">Ēdnīcas izvēle</string>
+    <string name="badge_canteen">ĒDNĪCA</string>
+    <string name="badge_roller">1h / 15min</string>
+    <string name="roller_time_title">Apmeklējuma laika rullītis</string>
+</resources>
